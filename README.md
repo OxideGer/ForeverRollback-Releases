@@ -81,7 +81,7 @@ Blizzard may remove old versions at any time. Some files of the versions up to 7
 - Questions and feedback: [ForeverCore Discord](https://discord.gg/vXBKZTMGVr)
 - Like the app? [Buy me a coffee](https://www.paypal.com/paypalme/tempritscher/1) ☕
 
-Playing with TortoiseBots? Take the sister app: [TortoiseRollback](https://github.com/OxideGer/TortoiseRollback-Releases).
+Playing with TortoiseBotsForever? Take the sister app: [TortoiseBotsForeverRollback](https://github.com/OxideGer/TortoiseBotsForeverRollback-Releases).
 
 More apps: [ForeverLan](https://github.com/OxideGer/ForeverLan-Releases) · [Server Manager](https://github.com/OxideGer/ServerManager-Releases) · [RealmForge](https://github.com/OxideGer/RealmForge-Releases)
 
