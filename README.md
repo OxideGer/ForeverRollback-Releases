@@ -7,12 +7,12 @@
 Lists every released version of World of Warcraft: Forever and installs the one your server needs, next to your current game.<br>
 For players on [ForeverCore](https://github.com/Karrz1/Karrz-playerbots-wow-forever) servers.
 
-![Version](https://img.shields.io/badge/version-1.0.0-E9B94F?style=for-the-badge&labelColor=0C0E18)
+![Version](https://img.shields.io/badge/version-1.1.0-E9B94F?style=for-the-badge&labelColor=0C0E18)
 ![Platforms](https://img.shields.io/badge/Windows_•_Linux_•_macOS-6FA8FF?style=for-the-badge&labelColor=0C0E18)
 ![Languages](https://img.shields.io/badge/English_•_Deutsch-8FE38A?style=for-the-badge&labelColor=0C0E18)
 ![License](https://img.shields.io/badge/license-freeware-D0A8FF?style=for-the-badge&labelColor=0C0E18)
 
-**[⬇ Download 1.0.0](https://github.com/OxideGer/ForeverRollback-Releases/releases/tag/v1.0.0)** · [Features](#features) · [Getting started](#getting-started) · [Manual](manual.md) · [Changelog](CHANGELOG.md)
+**[⬇ Download 1.1.0](https://github.com/OxideGer/ForeverRollback-Releases/releases/tag/v1.1.0)** · [Features](#features) · [Getting started](#getting-started) · [Manual](manual.md) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -26,11 +26,12 @@ An update arrives, Battle.net installs it, and your server does not accept the n
 
 | | |
 |---|---|
-| ⏳ **Every version** | The full list of released versions. New ones show up by themselves |
+| ⏳ **Every version** | The full list of released versions, up to the one Battle.net installed. New ones show up by themselves |
 | 🎯 **Knows your server** | Reads the newest ForeverCore release at every start, marks each version it accepts and recommends the right one |
 | ♻️ **Reuses your game** | Files you already have are copied. Often only a few hundred MB are left to download |
 | 🛡️ **Leaves your game alone** | Your installed game is only read. The chosen version gets its own folder |
 | ✅ **Checks every file** | Damaged files are fetched again. A finished installation can be checked and repaired |
+| 🔁 **Updates in place** | Turns a folder it made into another version. Only changed files are added, no second copy of 50 GB |
 | ⏸️ **Stops and continues** | Cancel at any time and pick up where you left off |
 | 🎒 **Takes your things along** | Settings and add-ons, if you want. High-resolution textures are optional |
 
@@ -46,17 +47,17 @@ An update arrives, Battle.net installs it, and your server does not accept the n
 
 | System | Download | Start |
 |---|---|---|
-| Windows 10 and 11 (64-bit) | [windows-x64.zip](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.0.0/ForeverRollback-1.0.0-windows-x64.zip) | `ForeverRollback.exe`. Not signed, so Windows may ask before the first start |
-| Linux (x64, with a desktop) | [linux-x64.tar.gz](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.0.0/ForeverRollback-1.0.0-linux-x64.tar.gz) | `ForeverRollback`. Installs the Windows game for Wine or Proton |
-| macOS 14 or newer, Apple silicon | [macos-arm64.zip](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.0.0/ForeverRollback-1.0.0-macos-arm64.zip) | `ForeverRollback.app`. Not notarized: allow the first start under System Settings › Privacy & Security |
-| macOS 14 or newer, Intel | [macos-x64.zip](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.0.0/ForeverRollback-1.0.0-macos-x64.zip) | same as above |
+| Windows 10 and 11 (64-bit) | [windows-x64.zip](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.1.0/ForeverRollback-1.1.0-windows-x64.zip) | `ForeverRollback.exe`. Not signed, so Windows may ask before the first start |
+| Linux (x64, with a desktop) | [linux-x64.tar.gz](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.1.0/ForeverRollback-1.1.0-linux-x64.tar.gz) | `ForeverRollback`. Installs the Windows game for Wine or Proton |
+| macOS 14 or newer, Apple silicon | [macos-arm64.zip](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.1.0/ForeverRollback-1.1.0-macos-arm64.zip) | `ForeverRollback.app`. Not notarized: allow the first start under System Settings › Privacy & Security |
+| macOS 14 or newer, Intel | [macos-x64.zip](https://github.com/OxideGer/ForeverRollback-Releases/releases/download/v1.1.0/ForeverRollback-1.1.0-macos-x64.zip) | same as above |
 
 1. Extract the archive, close the game and Battle.net, start ForeverRollback.
 2. Take the version marked **Recommended** and press **Continue**.
 3. Check the summary and press **Install now**.
 4. Choose the new folder in your launcher. Do not add it to Battle.net, it would update the game again.
 
-You need about 55 GB of free space, 95 GB with high-resolution textures. The [manual](manual.md) has the details.
+You need the game installed by Battle.net and about 55 GB of free space, 95 GB with high-resolution textures. The [manual](manual.md) has the details.
 
 ## Safe by design
 
@@ -68,9 +69,8 @@ You need about 55 GB of free space, 95 GB with high-resolution textures. The [ma
 
 | | |
 |---|---|
-| Windows | Versions 71427 and 71542 installed and started |
+| Windows | Version 71427 and a folder updated from 71427 to 71542 played in the world |
 | Linux, macOS | The program and its engine pass their tests on real machines. A complete game installed there has not been played yet |
-| Without an installed game | Covered by automated tests, not confirmed in the game yet |
 
 Blizzard may remove old versions at any time. Some files of the versions up to 70685 are already gone.
 
